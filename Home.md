@@ -31,4 +31,8 @@ https://ethereum.stackexchange.com/questions/55039/how-does-the-exploit-in-fomo3
 
 ## 可以做的事情
 
-1. 智能合约, 可以转让, 这样获得流动性
+1. P3D 二层智能合约, 可以转让, 这样获得流动性. 好像有一个判断 isHuman 的代码, 真的有效么? 
+
+这篇文章 PWN 了 Fomo3D. https://www.reddit.com/r/ethereum/comments/916xni/how_to_pwn_fomo3d_a_beginners_guide/
+
+
