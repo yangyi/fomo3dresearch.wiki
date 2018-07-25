@@ -35,4 +35,6 @@ https://ethereum.stackexchange.com/questions/55039/how-does-the-exploit-in-fomo3
 
 这篇文章 PWN 了 Fomo3D. https://www.reddit.com/r/ethereum/comments/916xni/how_to_pwn_fomo3d_a_beginners_guide/
 
+## 合约发现的 bug
 
+https://www.reddit.com/r/ethereum/comments/916xni/how_to_pwn_fomo3d_a_beginners_guide/
